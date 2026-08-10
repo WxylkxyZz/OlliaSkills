@@ -96,4 +96,4 @@ git clone <本仓库> ~/.claude/skills/OlliaSkills   # 或只复制子目录
 
 ## 📄 License
 
-MIT — 各 skill 自带 `LICENSE`（见 [`ds-vision-skill/LICENSE`](ds-vision-skill/LICENSE)）。
+[MIT](LICENSE) © 2026 WxylkxyZz
